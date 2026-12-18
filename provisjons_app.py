@@ -57,17 +57,6 @@ st.markdown(
         font-weight: 400;
     }
 
-    .header-logo {
-        display: flex;
-        align-items: center;
-        gap: 1rem;
-    }
-
-    .header-logo img {
-        height: 45px;
-        filter: brightness(0) invert(1);
-    }
-
     /* Input field styling */
     /* Style the wrapper (input + step buttons), not the inner input */
     [data-testid="stNumberInputContainer"] {
@@ -362,9 +351,6 @@ def main():
     st.markdown(
         """
         <div class="main-header">
-            <div class="header-logo">
-                <img src="https://logosandtypes.com/wp-content/uploads/2023/04/experis.svg" alt="Experis">
-            </div>
             <h1>Lønnskalkulator</h1>
         </div>
         """,
