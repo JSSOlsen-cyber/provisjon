@@ -292,7 +292,7 @@ class SalaryCalculator:
 
     @staticmethod
     def get_holidays(year):
-        """Norske helligdager som kan falle på en hverdag."""
+        """Norske helligdager, pluss julaften og nyttårsaften (fri uten feriedager)."""
         easter = SalaryCalculator.get_easter_sunday(year)
         return {
             date(year, 1, 1),                   # Første nyttårsdag
@@ -303,8 +303,10 @@ class SalaryCalculator:
             date(year, 5, 17),                  # Grunnlovsdag
             easter + timedelta(days=39),        # Kristi himmelfartsdag
             easter + timedelta(days=50),        # Andre pinsedag
+            date(year, 12, 24),                 # Julaften
             date(year, 12, 25),                 # Første juledag
             date(year, 12, 26),                 # Andre juledag
+            date(year, 12, 31),                 # Nyttårsaften
         }
 
     @staticmethod
